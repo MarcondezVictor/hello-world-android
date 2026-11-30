@@ -34,9 +34,9 @@ Displays a personalised "Hello World" screen with a dark background:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MarcondezVictor/hello-world-android.git
+   git clone https://github.com/MarcondezVictor/android-labs.git
    ```
-2. Open the folder in **Android Studio** and wait for the Gradle sync.
+2. Open the `01-hello-world` folder in **Android Studio** and wait for the Gradle sync.
 3. Select an emulator or a connected device and press **Run ▶**.
 
 ## Tech stack

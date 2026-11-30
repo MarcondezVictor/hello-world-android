@@ -1,0 +1,11 @@
+# Applies to every lab folder (01-hello-world/, 02-lifecycle/, ...)
+build/
+.gradle/
+local.properties
+.idea/
+*.iml
+.kotlin/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
