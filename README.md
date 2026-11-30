@@ -6,8 +6,8 @@ Android exercises from the Mobile Systems course at Politechnika Białostocka, E
 
 | # | Lab | What it practises | Screenshot |
 |---|-----|-------------------|------------|
-| 01 | [Hello World](01-hello-world/) | Setting up Android Studio, a first Activity and a Jetpack Compose UI (`setContent`, `Column`, `Text`, `Modifier`, `@Preview`) | – |
-| 02 | [Lifecycle](02-lifecycle/) | The Activity lifecycle (`onCreate` → `onDestroy`), logging each callback with timestamps and keeping the log across rotation with a `ViewModel` | – |
+| 01 | [Hello World](01-hello-world/) | Setting up Android Studio, a first Activity and a Jetpack Compose UI (`setContent`, `Column`, `Text`, `Modifier`, `@Preview`) | <img src="01-hello-world/screenshots/hello-world.png" alt="Hello World screen" width="180"> |
+| 02 | [Lifecycle](02-lifecycle/) | The Activity lifecycle (`onCreate` → `onDestroy`), logging each callback with timestamps and keeping the log across rotation with a `ViewModel` | <img src="02-lifecycle/screenshots/lifecycle.png" alt="Lifecycle log screen" width="180"> |
 
 ## Opening a lab in Android Studio
 
